@@ -5,7 +5,7 @@ import plotly.graph_objects as go
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_squared_error
 #cấu hình của hệ thống 
-st.set_page_config(page_title="Potato Forecast (V5.1 - Organic Update)", page_icon="🥔", layout="wide")
+st.set_page_config(page_title="Potato Forecast", page_icon="🥔", layout="wide")
 
 # Đường dẫn dữ liệu mặc định 
 DEFAULT_DATA_PATH = "C:\\Users\\ht\\Downloads\\Final_Dataset_Advanced_1698rows.csv"
